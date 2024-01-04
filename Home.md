@@ -1,7 +1,7 @@
 Welcome to Kevin Zhu's wiki!
 
 # About Me
-My name is Kevin Zhu and I'm specializing in bioinformatics and majoring in computer science. Currently, my research interests are in protein structure prediction, RNA therapeutics, and chemical language models. I actively [contribute](https://www.nature.com/articles/s41467-022-30839-x) to projects within the Matter Lab and collaborate with the OpenFold team.
+My name is Kevin Zhu and I'm specializing in bioinformatics and majoring in computer science. Currently, my research interests are in protein structure prediction, RNA therapeutics, and chemical language models. I actively [contribute](https://www.nature.com/articles/s41467-022-30839-x) to [projects](https://arxiv.org/abs/2308.09482v1) within the Matter Lab and collaborate with the OpenFold team.
 
 You can reach me at kevo.zhu@mail.utoronto.ca
 
