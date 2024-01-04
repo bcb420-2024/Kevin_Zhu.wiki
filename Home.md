@@ -6,4 +6,4 @@ My name is Kevin Zhu and I'm specializing in bioinformatics and majoring in comp
 You can reach me at kevo.zhu@mail.utoronto.ca
 
 # Journal 
-1. [Account Setup](https://github.com/bcb420-2024/Kevin_Zhu/wiki)
+1. [Account Setup](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Account-Setup)
