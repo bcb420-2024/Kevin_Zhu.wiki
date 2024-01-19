@@ -13,3 +13,5 @@ RUN R -e 'BiocManager::install(c("DESeq2"))'
 ```
 4. Ran `docker build -t kevqyzhu/bcb420_image-arm64 .` to build the new image.
 5. Ran `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 kevqyzhu/bcb420_image-arm64` to launch a new container.
+6. Created new Rmarkdown file `docker_testing.Rmd`. The code creates a 5x10 matrix of random integers, defines column and row names, and then calculates the fold change for each gene.
+7. Pushed Dockerfile and Rmarkdown file to repo.
