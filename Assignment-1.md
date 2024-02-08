@@ -9,7 +9,7 @@ TODO: add sources
 
 * Aβ forms soluble oligomers that are neurotoxic and accumulate into characteristic amyloid plaques observed in the brains of patients with AD. It has also been shown that mutations to key catalytic subunits of gamma-secretase is associated with familial AD (early onset). 
 
-* Gamma-secretase is known to cleave other protein substrates. Seems to be important for Notch signalling? Notch signalling is important for the differentiation of cells into neurons as well as controlling cancer cell division. We still don't have a full understanding of what γ-Secretase does to non-proliferating cells (such as neurons).
+* γ-Secretase is known to cleave other protein substrates: seems to be important for Notch signalling. Notch signalling is involved in the differentiation of cells into neurons as well as controlling cancer cell division. We still don't have a full understanding of what γ-Secretase does to non-proliferating cells (such as neurons).
 
 * ApoE4 variant is a genetic risk factor for AD. ApoE synthesis is enhanced in astrocytes and microglia during neuroinflammation in AD, and ApoE may act by mediating cholesterol transport or stimulating signaling pathways via a large number of receptors. Lipid accumulations containing cholesterol are common in the brains of patients with AD, suggesting a dysfunction of lipid metabolism in neurons in AD. How cholesterol and other lipids contribute to the neuronal impairments and neuroinflammatory response in AD and whether they might be related to γ-secretase are poorly studied.
 
