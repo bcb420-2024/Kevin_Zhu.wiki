@@ -16,6 +16,9 @@ The objective of this task is to analyze the RNAseq dataset that was identified 
 
 * Authors of the paper show that chronic suppression of γ-secretase, either pharmacologically or genetically, causes a loss of synaptic function that is induced by a decrease in cholesterol, revealing a direct causal relationship between γ-secretase, cholesterol, and synapses.
 
+## Dataset Overview
+
+
 # Analysis Steps
 
 TODO:
