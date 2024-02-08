@@ -3,7 +3,10 @@
 The objective of this task is to analyze the RNAseq dataset that was identified on GEO. The journal entry associated with choosing the dataset can be found [here](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Choosing-GEO-Dataset).
 
 # Overview on Dataset and Paper
-## Alzheimer's Disease background and Paper Overview
+### Alzheimer's Disease background and Paper Overview
+
+TODO: add sources
+
 * γ-Secretase is a protease known to cleave the CTFs of amyloid-beta precursor protein (APP) at its gamma site. γ-Secretase cleavage of APP CTFs generates secreted Aβ and p3 peptides as well as the APP intracellular domain (AICD) that may act in transcriptional regulation.
 
 * Aβ forms soluble oligomers that are neurotoxic and accumulate into characteristic amyloid plaques observed in the brains of patients with AD. It has also been shown that mutations to key catalytic subunits of gamma-secretase is associated with familial AD (early onset). 
@@ -16,7 +19,11 @@ The objective of this task is to analyze the RNAseq dataset that was identified 
 
 * Authors of the paper show that chronic suppression of γ-secretase, either pharmacologically or genetically, causes a loss of synaptic function that is induced by a decrease in cholesterol, revealing a direct causal relationship between γ-secretase, cholesterol, and synapses.
 
-## Dataset Overview
+### Dataset Overview
+
+TODO: explain different treatments of neurons to inhibit γ-Secretase.
+
+Authors trans-differentiated human embryonic stem (ES) cells into induced neurons (iNeurons), producing a population of relatively homogenous forebrain neurons.
 
 
 # Analysis Steps
