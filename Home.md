@@ -8,4 +8,4 @@ You can reach me at kevo.zhu@mail.utoronto.ca
 # Journal 
 1. [Account Setup](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Account-Setup)
 2. [Docker](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Docker)
-3. [Assignment 1](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1)
+3. [Choosing GEO Dataset](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Choosing-GEO-Dataset)
