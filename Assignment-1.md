@@ -3,9 +3,20 @@
 The objective of this task is to analyze the RNAseq dataset that was identified on GEO. The journal entry associated with choosing the dataset can be found [here](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Choosing-GEO-Dataset).
 
 # Overview on Dataset and Paper
- 
-TODO: 
-Summary of paper and key findings
+TODO: add sources
+
+* γ-Secretase is a protease known to cleave the CTFs of amyloid-beta precursor protein (APP) at its gamma site. γ-Secretase cleavage of APP CTFs generates secreted Aβ and p3 peptides as well as the APP intracellular domain (AICD) that may act in transcriptional regulation.
+
+* Aβ forms soluble oligomers that are neurotoxic and accumulate into characteristic amyloid plaques observed in the brains of patients with AD. It has also been shown that mutations to key catalytic subunits of gamma-secretase is associated with familial AD (early onset). 
+
+* Gamma-secretase is known to cleave other protein substrates. Seems to be important for Notch signalling? Notch signalling is important for the differentiation of cells into neurons as well as controlling cancer cell division. We still don't have a full understanding of what γ-Secretase does to non-proliferating cells (such as neurons).
+
+* ApoE4 variant is a genetic risk factor for AD. ApoE synthesis is enhanced in astrocytes and microglia during neuroinflammation in AD, and ApoE may act by mediating cholesterol transport or stimulating signaling pathways via a large number of receptors. Lipid accumulations containing cholesterol are common in the brains of patients with AD, suggesting a dysfunction of lipid metabolism in neurons in AD. How cholesterol and other lipids contribute to the neuronal impairments and neuroinflammatory response in AD and whether they might be related to γ-secretase are poorly studied.
+
+* In mouse embryonic fibroblasts (MEFs), γ-secretase inhibition lowered cellular cholesterol ester levels and reduced endocytosis of the low-density lipoprotein receptor (LDLR). Moreover, in MEFs, Aβ-mediated inhibition of high-mobility group coenzyme A (HMG-CoA) reductase seems to reduce cholesterol synthesis. However, No studies were carried out in neurons, particularly in human neurons, whose cholesterol metabolism is uniquely different from that of glia or peripheral cells.
+
+* Authors of the paper show that chronic suppression of γ-secretase, either pharmacologically or genetically, causes a loss of synaptic function that is induced by a decrease in cholesterol, revealing a direct causal relationship between γ-secretase, cholesterol, and synapses.
+
 # Analysis Steps
 
 TODO:
