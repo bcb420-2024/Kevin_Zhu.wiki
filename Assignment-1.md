@@ -46,4 +46,4 @@ TODO:
    * Questions and Answers
 4. References ✅
 
-Output of this Assignment is an Rmd file (link to Rmd file)
+Output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1).
