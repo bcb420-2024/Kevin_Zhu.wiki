@@ -21,7 +21,7 @@ TODO: add sources
 
 ### Dataset Overview
 
-TODO: explain different treatments of neurons to inhibit γ-Secretase.
+TODO: explain different treatments of neurons to inhibit γ-Secretase. ✅
 
 * Authors trans-differentiated human embryonic stem (ES) cells into induced neurons (iNeurons), producing a population of relatively homogenous forebrain neurons. 
 * RNA-seq experiments were conducted on each of the six biological replicates, following three treatment protocols: **Control**, **DAPT**, and **LY411575**. Specifically, DAPT and LY411575 treatments pharmaceutically induced chronic inhibition of γ-secretase. 
@@ -31,9 +31,19 @@ TODO: explain different treatments of neurons to inhibit γ-Secretase.
 # Analysis Steps
 
 TODO:
-1. Map data to HUGO symbols
-2. Clean the data (removing outliers)
-3. Apply Normalization
-4. Documentation and debrief
+1. Map data to HUGO symbols ✅
+   * Introduction of Dataset 
+   * Downloading the Dataset
+2. Clean the data (removing outliers) ✅
+   * Converting Dataset from Transcript to Gene Level 
+   * Filtering the Data
+3. Apply Normalization ✅
+   * Initial Plotting 
+   * Normalization using TMM
+4. Initial Analysis and Documentation ✅
+   * MDS Plotting 
+   * Writing Out the Data 
+   * Questions and Answers
+4. References ✅
 
 Output of this Assignment is an Rmd file (link to Rmd file)
