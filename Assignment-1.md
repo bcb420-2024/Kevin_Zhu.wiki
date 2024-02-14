@@ -28,7 +28,7 @@ TODO: explain different treatments of neurons to inhibit γ-Secretase. ✅
 * The authors seem to conclude that the upregulated genes induced by the γ-secretase inhibition in human neurons are associated with the synthesis or transport of cholesterol. 
 
 
-# Analysis Steps
+# Analysis Steps V1
 
 TODO:
 1. Map data to HUGO symbols ✅
@@ -37,6 +37,26 @@ TODO:
 2. Clean the data (removing outliers) ✅
    * Converting Dataset from Transcript to Gene Level 
    * Filtering the Data
+3. Apply Normalization ✅
+   * Initial Plotting 
+   * Normalization using TMM
+4. Initial Analysis and Documentation ✅
+   * MDS Plotting 
+   * Writing Out the Data 
+   * Questions and Answers
+4. References ✅
+
+# Analysis Steps V2
+
+Per Prof. Isserlin's announcements, I decided to redo the analysis using GEO's new beta feature to download gene-level raw RNA-seq counts. Note that the earlier attempt to process the file involved using the supplemental file provided on GEO. This NCBI-generated RNA-seq count data should circumvent this issue.
+
+TODO:
+1. Map data to HUGO symbols ✅
+   * Introduction of Dataset 
+   * Downloading the Dataset
+2. Clean the data (removing outliers) ✅
+   * Filtering Rows with Low Counts C
+   * Converting to HGNC symbols
 3. Apply Normalization ✅
    * Initial Plotting 
    * Normalization using TMM
