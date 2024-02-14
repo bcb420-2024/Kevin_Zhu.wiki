@@ -46,6 +46,9 @@ TODO:
    * Questions and Answers
 4. References ✅
 
+The initial version of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1_old).
+
+
 # Analysis Steps V2
 
 Per Prof. Isserlin's announcements, I decided to redo the analysis using GEO's new beta feature to download gene-level raw RNA-seq counts. Note that the earlier attempt to process the file involved using the supplemental file provided on GEO. This NCBI-generated RNA-seq count data should circumvent this issue.
@@ -66,4 +69,4 @@ TODO:
    * Questions and Answers
 4. References ✅
 
-Output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1).
+Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1).
