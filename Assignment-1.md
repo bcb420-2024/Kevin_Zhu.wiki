@@ -63,10 +63,5 @@ TODO:
 3. Apply Normalization ✅
    * Initial Plotting 
    * Normalization using TMM
-4. Initial Analysis and Documentation ✅
-   * MDS Plotting 
-   * Writing Out the Data 
-   * Questions and Answers
-4. References ✅
 
 Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1).
