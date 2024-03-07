@@ -11,3 +11,4 @@ You can reach me at kevo.zhu@mail.utoronto.ca
 3. [Choosing GEO Dataset](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Choosing-GEO-Dataset)
 4. [Assignment 1](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1)
 5. [Annotation Source: Online Mendelian Inheritance in Man](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Annotation-Source:-Online-Mendelian-Inheritance-in-Man)
+6. [G:Profiler](https://github.com/bcb420-2024/Kevin_Zhu/wiki/G:Profiler)
