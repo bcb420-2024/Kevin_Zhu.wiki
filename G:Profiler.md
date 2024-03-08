@@ -14,17 +14,39 @@ The objective of this task is to use a provided list of [genes](https://github.c
 
 These were the Overview results obtained after completing running the g:profiler query:
 
-<img width="1108" alt="Screenshot 2024-03-07 at 5 33 58 PM" src="https://github.com/bcb420-2024/Kevin_Zhu/assets/60412774/5a3d581c-d908-497e-b2e3-b1b89bdd3976">
+![Screenshot 2024-03-07 at 10 55 30 PM](https://github.com/bcb420-2024/Kevin_Zhu/assets/60412774/c626b2d2-dd51-4228-81e4-ab112178076c)
+
 
 1. What is the top term returned in each data source?
+* GO: immune system process
+* REAC: Immune System
+* WP: Allograft rejection
 
 2. How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+* Total GO: 21031
+   * GO: immune system process - 2776
+* Total REAC: 10842
+   * REAC: Immune System - 2052
+* Total WP: 8286
+   * WP: Allograft rejection - 88
 
 3. How many genes from our query are found in the above genesets?
-Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
 
-4. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+* GO: immune system process - 259/415
+* REAC: Immune System - 222/337
+* WP: Allograft rejection - 32/296
 
-5. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+4. Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
+
+The results indeed changed. These were the highest terms and their respective number of genes from the query:
+* GO: antigen processing and presentation - 39/415
+* REAC: Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell - 47/337
+* WP: Allograft rejection - 32/296
+
+5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+
+The 4 subtypes of ovarian cancer are: mesenchymal, proliferative, immunoreactive, and differentiated ([Y Hu et al., 2020](https://www.frontiersin.org/articles/10.3389/fcell.2020.00647/full)). The most likely ovarian expression subtype that the gene list represents is immunoreactive, as most of the top query results suggest that the pathway is related to the immune system. 
+
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
 
