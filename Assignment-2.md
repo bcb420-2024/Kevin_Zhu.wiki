@@ -1,6 +1,6 @@
 # Objective
 
-The object for this assignment is to take the normalized expression data from the previous Assignment #1 and rank the genes according ot differential expression. Once this list ranked, thresholded over-representation analysis will be performed to highlight the dominant similarities in the top set of genes.
+The object for this assignment is to take the normalized expression data from the previous Assignment #1 and rank the genes according to differential expression. Once this list ranked, thresholded over-representation analysis will be performed to highlight the dominant similarities in the top set of genes. For more information about the dataset of choice and previous work done to normalize the data, this [link](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1) contains the Journal entry for Assignment 1. 
 
 # Analysis Steps
 
