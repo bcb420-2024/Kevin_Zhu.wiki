@@ -1,6 +1,6 @@
 # Objective
 
-The objective of this task is to analyze the RNAseq dataset that was identified on GEO. The journal entry associated with choosing the dataset can be found [here](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Choosing-GEO-Dataset).
+The object for this assignment is to take the normalized expression data from the previous Assignment #1 and rank the genes according ot differential expression. Once this list ranked, thresholded over-representation analysis will be performed to highlight the dominant similarities in the top set of genes.
 
 # Analysis Steps
 
@@ -19,7 +19,7 @@ The objective of this task is to analyze the RNAseq dataset that was identified 
    * Do the over-representation results support conclusions or mechanism discussed in the original paper?
    * Find additional evidence to support the results. 
 
-Final output of this Assignment is an Rmd and html file found here.
+Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A2).
 
 # Citations
 
