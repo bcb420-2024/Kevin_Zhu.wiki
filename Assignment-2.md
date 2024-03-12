@@ -4,18 +4,18 @@ The object for this assignment is to take the normalized expression data from th
 
 # Analysis Steps
 
-1. Differential gene expression
+1. Differential gene expression  ✅
    * Calculate p-values for each of the genes.
    * Multiple hypothesis testing - correct p-values using a multiple hypothesis correction method.
    * Visualize amount of differentially expressed genes using an MA Plot or a Volcano plot; highlight genes of interest.
    * Visualize top hits using a heatmap.
 
-2. Thresholded overrepresentation analysis
+2. Thresholded overrepresentation analysis  ✅
    * Choose method for thresholded gene set enrichment analysis
    * Choose annotation set to perform analysis.
    * Re-run analysis separately for up-regulated and down-regulated genes.
  
-3. Interpretation
+3. Interpretation  ✅
    * Do the over-representation results support conclusions or mechanism discussed in the original paper?
    * Find additional evidence to support the results. 
 
