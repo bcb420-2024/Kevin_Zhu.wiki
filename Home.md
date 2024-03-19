@@ -13,3 +13,4 @@ You can reach me at kevo.zhu@mail.utoronto.ca
 5. [Annotation Source: Online Mendelian Inheritance in Man](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Annotation-Source:-Online-Mendelian-Inheritance-in-Man)
 6. [G:Profiler](https://github.com/bcb420-2024/Kevin_Zhu/wiki/G:Profiler)
 7. [Assignment 2](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-2)
+8. [GSEA](https://github.com/bcb420-2024/Kevin_Zhu/wiki/GSEA)
