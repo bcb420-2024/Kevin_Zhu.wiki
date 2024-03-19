@@ -14,6 +14,7 @@ The objective of this task is to perform a GSEA preranked analysis, given a rank
 # Results and Questions
 
 1. Explain the reasons for using each of the above parameters.
+
 The maximum geneset size was set to 200 in order to reduce instances of detecting false-positives; this increases the robustness of our analysis by limiting the number of genes we use to determine the results. Setting a limit also reduces the computation time needed for this analysis. 
 
 The minimum geneset size was set to 15 because genesets that are too small may lack the statistical power to detect subtle but biologically relevant changes in gene expression. This can lead to false negatives, where meaningful biological signals are overlooked.
