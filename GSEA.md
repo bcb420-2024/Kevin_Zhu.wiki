@@ -21,6 +21,8 @@ The minimum geneset size was set to 15 because genesets that are too small may l
 
 The parameter "no collapse" was used because the rank fule already contained the correct gene symbols, so we did not need to probe for names a second time. 
 
+We also opted to dable the Inferred from Electronic Annotation (IEA) category due to its indirect nature and inherent unreliability.
+
 2. What is the top gene set returned for the Mesenchymal sub type? What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions: What is its pvalue, ES, NES and FDR associated with it. How many genes in its leading edge? What is the top gene associated with this geneset.
 
 * Mesenchymal sub type
