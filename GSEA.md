@@ -19,7 +19,7 @@ The maximum geneset size was set to 200 in order to reduce instances of detectin
 
 The minimum geneset size was set to 15 because genesets that are too small may lack the statistical power to detect subtle but biologically relevant changes in gene expression. This can lead to false negatives, where meaningful biological signals are overlooked.
 
-The parameter "no collapse" was used because the rank fule already contained the correct gene symbols, so we did not need to probe for names a second time. 
+The parameter "no collapse" was used because the rank file already contained the correct gene symbols, so we did not need to probe for names a second time. 
 
 We also opted to dable the Inferred from Electronic Annotation (IEA) category due to its indirect nature and inherent unreliability.
 
