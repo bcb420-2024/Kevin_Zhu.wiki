@@ -9,11 +9,11 @@ Non-thresholded Gene set Enrichment Analysis ✅
 
 Visualizing network with Cytoscape
 * Attempt to run Cytoscape using R. This is currently unsuccessful as docker poses additional challenges to automating Cytoscape.
-* Run Cytoscape on Desktop and produce initial network. Parameters:
+* Run Cytoscape on Desktop and produce initial network with the following parameters. ✅
    * Analysis type: GSEA
    * FDR qvalue cutoff: 0.0001
    * Similarity edge cutoff: 0.375
-* Clean up and annotate:
+* Clean up and annotate ✅
    * Separated neg and pos nodes
    * Performed autoannotations
    * Identified primary groups: "superpathway cholesterol disorders" seems to be the pathway of interest identified by the original paper
