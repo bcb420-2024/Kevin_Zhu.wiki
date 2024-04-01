@@ -1,6 +1,25 @@
 # Objective
 
 # Analysis Steps
+Non-thresholded Gene set Enrichment Analysis ✅
+* Download Bader geneset file 
+* Create rank file 
+* Run GSEA on R using `fgsea` as the docker image doesn't work with Macbook
+* Convert results from `fgsea` to format that works with Cytoscape
+
+Visualizing network with Cytoscape
+* Attempt to run Cytoscape using R. This is currently unsuccessful as docker poses additional challenges to automating Cytoscape.
+* Run Cytoscape on Desktop and produce initial network. Parameters:
+   * Analysis type: GSEA
+   * FDR qvalue cutoff: 0.0001
+   * Similarity edge cutoff: 0.375
+* Clean up and annotate:
+   * Separated neg and pos nodes
+   * Performed autoannotations
+   * Identified primary groups: "superpathway cholesterol disorders" seems to be the pathway of interest identified by the original paper
+
+Interpretation and Post-analysis:
+
 
 Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A3).
 
