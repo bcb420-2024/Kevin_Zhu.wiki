@@ -64,7 +64,7 @@ TODO:
    * Initial Plotting 
    * Normalization using TMM
 
-Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A1).
+Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1_KevinZhu.html) file.
 
 # Citations
 
