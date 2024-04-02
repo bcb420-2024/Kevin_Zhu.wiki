@@ -17,6 +17,9 @@ Visualizing network with Cytoscape
    * Separated neg and pos nodes
    * Performed autoannotations
    * Identified primary groups: "superpathway cholesterol disorders" seems to be the pathway of interest identified by the original paper
+* Collapse network and identify important themes ✅
+   * Needed to change some of the group settings in order to collapse the network and retain proper node colouring: Enable attribute aggregation
+   * Identified interesting verapamil pathway that relates to Ca+ channelling; this has been implicated as a method for improving symptoms of dementia patients
 
 Interpretation and Post-analysis:
 * Dark Matter ✅
