@@ -19,7 +19,12 @@ Visualizing network with Cytoscape
    * Identified primary groups: "superpathway cholesterol disorders" seems to be the pathway of interest identified by the original paper
 
 Interpretation and Post-analysis:
-
+* Dark Matter ✅
+   * Identified set of significantly differentially expressed genes not included anywhere in the geneset 
+   * Identified set of significantly differentially expressed genes not included in the enriched pathways
+   * Created Heatmaps
+   * Identified some interesting genes (LDLR and VSNL1) from the dark matter set
+* Comparison to A2, original paper, and outside literature
 
 Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A3).
 
