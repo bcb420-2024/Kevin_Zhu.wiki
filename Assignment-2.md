@@ -19,7 +19,7 @@ The object for this assignment is to take the normalized expression data from th
    * Do the over-representation results support conclusions or mechanism discussed in the original paper?
    * Find additional evidence to support the results. 
 
-Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A2).
+Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.html) file.
 
 # Citations
 
