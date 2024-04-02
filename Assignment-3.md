@@ -26,7 +26,7 @@ Interpretation and Post-analysis:
    * Identified some interesting genes (LDLR and VSNL1) from the dark matter set
 * Comparison to A2, original paper, and outside literature
 
-Final output of this Assignment is an Rmd and html file found [here](https://github.com/bcb420-2024/Kevin_Zhu/tree/main/A3).
+Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.html) file.
 
 # Citations
 
