@@ -81,6 +81,12 @@ Martin, Fergal J., et al. “Ensembl 2023.” Nucleic Acids Research,
 vol. 51, no. D1, 6 Jan. 2023, pp. D933–D941, pubmed.ncbi.nlm.nih.gov/36318249/, 
 https://doi.org/10.1093/nar/gkac958.
 
+Merico, D., Isserlin, R., Stueker, O., Emili, A., & Bader, G. D. (2010). 
+Enrichment map: A network-based method for gene-set enrichment visualization 
+and interpretation. PLoS ONE, 5(11). 
+https://doi.org/10.1371/journal.pone.0013984 
+
+
 Robinson MD, McCarthy DJ and Smyth GK (2010). edgeR: a Bioconductor package for 
 differential expression analysis of digital gene expression data. 
 Bioinformatics 26, 139-140
