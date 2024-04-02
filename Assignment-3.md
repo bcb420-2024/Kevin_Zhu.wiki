@@ -86,6 +86,9 @@ Enrichment map: A network-based method for gene-set enrichment visualization
 and interpretation. PLoS ONE, 5(11). 
 https://doi.org/10.1371/journal.pone.0013984 
 
+Popović, N., Morales-Delgado, N., Vidal Mena, D., Alonso, A., Pascual Martínez, 
+M., Caballero Bleda, M., & Popović, M. (2020). Verapamil and alzheimer’s 
+disease: Past, present, and future. Frontiers in Pharmacology, 11. https://doi.org/10.3389/fphar.2020.00562 
 
 Robinson MD, McCarthy DJ and Smyth GK (2010). edgeR: a Bioconductor package for 
 differential expression analysis of digital gene expression data. 
