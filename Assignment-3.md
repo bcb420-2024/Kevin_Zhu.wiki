@@ -30,33 +30,89 @@ Final output of this Assignment is an Rmd and html file found [here](https://git
 
 # Citations
 
-Bache S, Wickham H (2022). magrittr: A Forward-Pipe Operator for R. R package version 2.0.3, https://github.com/tidyverse/magrittr, https://magrittr.tidyverse.org/.
+Bache S, Wickham H (2022). _magrittr: A Forward-Pipe Operator for R_. R package 
+version 2.0.3, https://github.com/tidyverse/magrittr, 
+<https://magrittr.tidyverse.org>.
 
-Davis, S. and Meltzer, P. S. GEOquery: a bridge between the Gene Expression Omnibus (GEO) and BioConductor. Bioinformatics, 2007, 14, 1846-1847
+Davis, S. and Meltzer, P. S. GEOquery: a bridge between the Gene Expression 
+Omnibus (GEO) and BioConductor. Bioinformatics, 2007, 14, 1846-1847
 
-Essayan-Perez, Sofia, and Thomas C Südhof. “Neuronal γ-Secretase Regulates Lipid Metabolism, Linking Cholesterol to Synaptic Dysfunction in Alzheimer’s Disease.” Neuron, vol. 111, no. 20, 1 Oct. 2023, pp. 3176-3194.e7, https://doi.org/10.1016/j.neuron.2023.07.005.
+Efron B, Tibshirani R (2022). _GSA: Gene Set Analysis_. R package version 
+1.03.2, <http://www-stat.stanford.edu/~tibs/GSA>.
 
-Gu Z, Eils R, Schlesner M (2016). “Complex heatmaps reveal patterns and correlations in multidimensional genomic data.” Bioinformatics. doi:10.1093/bioinformatics/btw313.
+Essayan-Perez, Sofia, and Thomas C Südhof. “Neuronal γ-Secretase Regulates 
+Lipid Metabolism, Linking Cholesterol to Synaptic Dysfunction in Alzheimer’s 
+Disease.” Neuron, vol. 111, no. 20, 1 Oct. 2023, pp. 3176-3194.e7, 
+https://doi.org/10.1016/j.neuron.2023.07.005.
+
+Halbgebauer, S., Steinacker, P., Riedel, D., Oeckl, P., Anderl-Straub, 
+S., Lombardi, J., von Arnim, C. A., Nagl, M., Giese, A., Ludolph, A. C., & 
+Otto, M. (2022). Visinin-like protein 1 levels in blood and CSF as emerging 
+markers for alzheimer’s and other Neurodegenerative Diseases. Alzheimer’s 
+Research &amp; Therapy, 14(1). https://doi.org/10.1186/s13195-022-01122-4 
+
+Gu Z, Eils R, Schlesner M (2016). “Complex heatmaps reveal patterns and 
+correlations in multidimensional genomic data.” Bioinformatics. 
+doi:10.1093/bioinformatics/btw313.
 
 Gu Z (2022). “Complex Heatmap Visualization.” iMeta. doi:10.1002/imt2.43.
 
-Gu Z, Gu L, Eils R, Schlesner M, Brors B (2014). “circlize implements and enhances circular visualization in R.” Bioinformatics, 30, 2811-2812.
+Gu Z, Gu L, Eils R, Schlesner M, Brors B (2014). “circlize implements and 
+enhances circular visualization in R.” Bioinformatics, 30, 2811-2812.
 
-Kim, Y., Kim, C., Jang, H. Y., & Mook-Jung, I. (2016). Inhibition of cholesterol biosynthesis reduces γ-secretase activity and amyloid-β generation. Journal of Alzheimer’s Disease, 51(4), 1057–1068. https://doi.org/10.3233/jad-150982
+Kim, J., Castellano, J. M., Jiang, H., Basak, J. M., Parsadanian, M., Pham, 
+V., Mason, S. M., Paul, S. M., & Holtzman, D. M. (2009). Overexpression of 
+low-density lipoprotein receptor in the brain markedly inhibits amyloid 
+deposition and increases extracellular AΒ clearance. Neuron, 64(5), 632–644. https://doi.org/10.1016/j.neuron.2009.11.013 
 
-Kolberg L, Raudvere U, Kuzmin I, Vilo J, Peterson H (2020). “gprofiler2– an R package for gene list functional enrichment analysis and namespace conversion toolset g:Profiler.” F1000Research, 9 (ELIXIR)(709). R package version 0.2.3.
+Kim, Y., Kim, C., Jang, H. Y., & Mook-Jung, I. (2016). Inhibition of 
+cholesterol biosynthesis reduces γ-secretase activity and amyloid-β generation. 
+Journal of Alzheimer’s Disease, 51(4), 1057–1068. 
+https://doi.org/10.3233/jad-150982 
 
-Martin, Fergal J., et al. “Ensembl 2023.” Nucleic Acids Research, vol. 51, no. D1, 6 Jan. 2023, pp. D933–D941, pubmed.ncbi.nlm.nih.gov/36318249/, https://doi.org/10.1093/nar/gkac958.
+Kolberg L, Raudvere U, Kuzmin I, Vilo J, Peterson H (2020). “gprofiler2– an 
+R package for gene list functional enrichment analysis and namespace conversion 
+toolset g:Profiler.” F1000Research, 9 (ELIXIR)(709). R package version 0.2.3.
 
-Robinson MD, McCarthy DJ and Smyth GK (2010). edgeR: a Bioconductor package for differential expression analysis of digital gene expression data. Bioinformatics 26, 139-140
+Korotkevich G., Sukhov V., Sergushichev A. Fast gene set enrichment analysis. 
+bioRxiv (2019), doi:10.1101/060012
 
-Wickham H (2016). ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag New York. ISBN 978-3-319-24277-4, https://ggplot2.tidyverse.org/.
+Martin, Fergal J., et al. “Ensembl 2023.” Nucleic Acids Research, 
+vol. 51, no. D1, 6 Jan. 2023, pp. D933–D941, pubmed.ncbi.nlm.nih.gov/36318249/, 
+https://doi.org/10.1093/nar/gkac958.
 
-Wickham H, Henry L (2023). purrr: Functional Programming Tools. R package version 1.0.2, https://github.com/tidyverse/purrr, https://purrr.tidyverse.org/.
+Robinson MD, McCarthy DJ and Smyth GK (2010). edgeR: a Bioconductor package for 
+differential expression analysis of digital gene expression data. 
+Bioinformatics 26, 139-140
 
-Wickham H, François R, Henry L, Müller K, Vaughan D (2023). dplyr: A Grammar of Data Manipulation. R package version 1.1.4, https://cran.r-project.org/package=dplyr.
+Santangelo, R., Giuffrida, M. L., Satriano, C., Tomasello, M. F., Zimbone, S., 
+& Copani, A. (2021). Β-amyloid monomers drive up neuronal aerobic glycolysis 
+in response to energy stressors. Aging, 13(14), 18033–18050. 
+https://doi.org/10.18632/aging.203330 
 
-Yihui Xie (2015) Dynamic Documents with R and knitr. 2nd edition. Chapman and Hall/CRC. ISBN 978-1498716963
+Temple Lang D (2023). 
+_RCurl: General Network (HTTP/FTP/...) Client Interface for R_. R package 
+version 1.98-1.13, https://CRAN.R-project.org/package=RCurl>
 
-Mapping identifiers for the integration of genomic datasets with the R/Bioconductor package biomaRt. Steffen Durinck, Paul T. Spellman, Ewan Birney and Wolfgang Huber, Nature Protocols 4, 1184-1191 (2009).
+Wickham H (2016). ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag 
+New York. ISBN 978-3-319-24277-4, https://ggplot2.tidyverse.org.
+
+Wickham H (2023). _httr: Tools for Working with URLs and HTTP_. R package 
+version 1.4.7, <https://CRAN.R-project.org/package=httr>.
+  
+Wickham H, Henry L (2023). _purrr: Functional Programming Tools_. R package 
+version 1.0.2, https://github.com/tidyverse/purrr, 
+https://purrr.tidyverse.org/.
+
+Wickham H, François R, Henry L, Müller K, Vaughan D (2023). _dplyr: A Grammar 
+of Data Manipulation_. R package version 1.1.4, 
+https://CRAN.R-project.org/package=dplyr.
+  
+Yihui Xie (2015) Dynamic Documents with R and knitr. 2nd edition. Chapman and 
+Hall/CRC. ISBN 978-1498716963
+
+Mapping identifiers for the integration of genomic datasets with the 
+R/Bioconductor package biomaRt. Steffen Durinck, Paul T. Spellman, Ewan Birney 
+and Wolfgang Huber, Nature Protocols 4, 1184-1191 (2009).
+
 
