@@ -1,5 +1,17 @@
 # Objective
 
+The object for this assignment is to conduct non-thresholded gene set enrichment analysis using the ranked set of genes from Assignment #2. We will then compare these findings to the results from the thresholded analysis in the previous assignment.
+
+# Brief Overview of Assignments #1 and #2
+
+In [Assignment #1](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1), a dataset with GEO ID GSE206102 was downloaded, cleaned, and normalized for subsequent analysis in the following assignments. The final dataset coverage is 14244 genes; each condition ended up having four total replicates following normalization.
+
+The RNA-seq experiment associated with this dataset was conducted over six biological replicates of induced neuronal cells. There were three treatments: control (0.6% DMSO), DAPT(40 uM), and LY411575(2.5 uM). The latter two treatments were used to chronically inhibit γ-secretase. γ-secretase inhibition is known to lowered cellular cholesterol ester levels and reduce endocytosis of the low-density lipoprotein receptor (LDLR). However, No studies were carried out in human neurons. A more detailed overview about the dataset in the analysis can be found in the full write-up for Assignment #1.
+
+In [Assignment #2](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-2), the normalized expression data from the previous assignment was used to rank the genes according to differential expression. With this ranked list, we performed over-representation analysis with thresholds to highlight the dominant similarities in the top set of genes. Through this analysis, 91 and 437 genes were identified as being statistically signficant when using FDR < 0.1 and p < 0.05 as a cutoff respectively.
+
+Finally, a thresholded gene set enrichment analysis was performed using G:Profiler. Applying thresholds of FDR < 0.1, we identify 1153 genesets for upregulated genes (logFC > 0), 1330 for downregulated genes (logFC > 0), and 1957 for the combined list. Upon further refinement by filtering for term sizes less than or equal to 200, our analysis yields 678 genesets for upregulated genes, 795 for downregulated genes, and 1333 for the combined list.
+
 # Analysis Steps
 Non-thresholded Gene set Enrichment Analysis ✅
 * Download Bader geneset file 
