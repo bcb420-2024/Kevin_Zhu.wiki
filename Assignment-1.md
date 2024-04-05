@@ -66,6 +66,10 @@ TODO:
 
 Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A1_KevinZhu.html) file.
 
+# Conclusions
+
+Overall, I was able to complete the objective of this task, which was to analyze and normalize the RNAseq data set from GEO. That being said, there were certainly some hurdles along the way, such as needing to redo the analysis with gene-level raw RNA-seq counts. Furthermore, mapping genes to HUGO symbols, albeit simple-sounding, proved rather challenging at times. It certainly showcases the confusion that can arise when there are multiple naming/labelling standards for the same genes. 
+
 # Citations
 
 Davis, S. and Meltzer, P. S. GEOquery: a bridge between the Gene Expression 
