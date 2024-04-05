@@ -35,6 +35,10 @@ Note that the most efficient way of querying this database is likely through the
 
 The primary identifiers associated to genes with annotations are OMIM IDs. these identifiers are assigned to each entry in the database, and represents a specific genetic disorder, phenotype, or gene. So, each gene will typically have an OMIM Gene ID, as well as a set of OMIM Phenotype IDs that represent specific disorders or traits associated with that gene. 
 
+# Conclusions
+
+This task led me to the realization that there are many different annotation sources, each providing different perspectives on characterizing genes and their associated properties/phenotypes. Overall, I am quite interested in using OMIM in my future analysis, especially as there is a rather simple API that I can interface with to automate data processing. 
+
 # Citations
 
 Online Mendelian Inheritance in Man, OMIM®. McKusick-Nathans Institute of Genetic Medicine, Johns Hopkins University (Baltimore, MD), {date}. World Wide Web URL: https://omim.org/
