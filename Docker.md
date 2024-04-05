@@ -16,5 +16,9 @@ RUN R -e 'BiocManager::install(c("DESeq2"))'
 6. Created new Rmarkdown file `docker_testing.Rmd`. The code creates a 5x10 matrix of random integers, defines column and row names, and then calculates the fold change for each gene.
 7. Pushed Dockerfile and Rmarkdown file to repo.
 
+# Conclusions
+
+Overall, using Docker has been a very eye-opening experience, as it provides a good introduction to containerized technology. This versatility and compatibility of Docker containers with various environments and platforms inspire confidence in utilizing this tool for future projects, even beyond this class. 
+
 # Citations
 Merkel, D. (2014). Docker: lightweight linux containers for consistent development and deployment. Linux Journal, 2014(239), 2.
