@@ -10,7 +10,7 @@ The objective of this task is to identify an RNAseq dataset on GEO for Assignmen
 4. Added this dataset to the main student [wiki](https://github.com/bcb420-2024/Student-wiki/wiki/BCB420--2024-Student-Wiki).
 5. There were a few concerns raised by Prof. Isserlin about the lack of counts data. However, the abundance data was actually included in the GEO submission. The issue is that the output files were separated per sample; they will need to be merged into one dataset file. Furthermore, the data was also captured on the transcript, and not gene level. Prof. Isserlin mentioned that this [tool](https://bioconductor.org/packages/devel/bioc/vignettes/tximport/inst/doc/tximport.html) could help collapse the data. 
 
-### Alzheimer's Disease background and Paper Overview
+# Alzheimer's Disease background and Paper Overview
 
 γ-Secretase is a protease known to cleave the CTFs of amyloid-beta precursor protein (APP) at its gamma site. γ-Secretase cleavage of APP CTFs generates secreted Aβ and p3 peptides as well as the APP intracellular domain (AICD) that may act in transcriptional regulation. Aβ forms soluble oligomers that are neurotoxic and accumulate into characteristic amyloid plaques observed in the brains of patients with AD. It has also been shown that mutations to key catalytic subunits of gamma-secretase is associated with familial AD (early onset). 
 
@@ -22,7 +22,7 @@ In mouse embryonic fibroblasts (MEFs), γ-secretase inhibition lowered cellular 
 
 The authors of the paper (Essayan-Perez et al., 2023) show that chronic suppression of γ-secretase, either pharmacologically or genetically, causes a loss of synaptic function that is induced by a decrease in cholesterol, revealing a direct causal relationship between γ-secretase, cholesterol, and synapses.
 
-### Dataset Overview
+# Dataset Overview
 
 Essayan-Perez et al. trans-differentiated human embryonic stem (ES) cells into induced neurons (iNeurons), producing a population of relatively homogenous forebrain neurons. RNA-seq experiments were conducted on each of the six biological replicates, following three treatment protocols: **Control**, **DAPT**, and **LY411575**. Specifically, DAPT and LY411575 treatments pharmaceutically induced chronic inhibition of γ-secretase. 
 
