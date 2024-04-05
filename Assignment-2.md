@@ -10,19 +10,20 @@ The RNA-seq experiment associated with this dataset was conducted over six biolo
 # Analysis Steps
 
 1. Differential gene expression  ✅
-   * Calculate p-values for each of the genes.
-   * Multiple hypothesis testing - correct p-values using a multiple hypothesis correction method.
+   * There are three treatments: control, LY411575, and DAPT. This makes our subsequent analysis more difficult. However, both LY411575 and DAPT are used to pharmaceutically induce chronic γ-secretase inhibition.  Decided to combine the LY411575, and DAPT samples under “γ-secretase inhibition” to see if there are any obvious changes in the RNA-seq data compared to the control.
+   * Chose the typical significance threshold α=0.05; 437 genes exhibited statistically significant differential expression (their p-values < 0.05).
+   * Used False Discovery Rate (FDR) correction to address multiple hypotheses in this analysis. The preference for FDR over Bonferroni’s correction stems from its relatively less stringent nature, which allows us to keep a broader set of significant genes. Threshold for FDR was set to 0.1 in this analysis, as it was the value the authors used in the original paper (Essayan-Perez & Südhof 2024). Identified 91 genes exhibiting significant differential expression.
    * Visualize amount of differentially expressed genes using an MA Plot or a Volcano plot; highlight genes of interest.
-   * Visualize top hits using a heatmap.
+   * Visualize top hits using a heatmap. Samples treated with DAPT and LY411575 all seem to cluster together, separate from the control samples. This behavior was expected as both treatments were intended to pharmaceutically induce chronic γ-secretase inhibition;
 
 2. Thresholded overrepresentation analysis  ✅
-   * Choose method for thresholded gene set enrichment analysis
-   * Choose annotation set to perform analysis.
+   * Choose method for thresholded gene set enrichment analysis. `g:Profiler` allows us to deduce enriched biological pathways and functional annotations associated with top hits, enhancing the interpretation of our analysis.
+   * Choose annotation set to perform analysis. This analysis incorporates GO biological process, Reactome, and WikiPathways as annotation databases. Electronic GO annotations were exluded to ensure that only high-quality annotations were being used in our analysis.
    * Re-run analysis separately for up-regulated and down-regulated genes.
  
 3. Interpretation  ✅
-   * Do the over-representation results support conclusions or mechanism discussed in the original paper?
-   * Find additional evidence to support the results. 
+   * Results seem to closely match the results from the original paper (Essayan-Perez & Südhof 2024). Notably, the authors observed that all the unregulated genes induced by chronic γ-secretase inhibition in human neuronal cells were associated with cholesterol biosynthesis pathways.
+   *  In “Inhibition of Cholesterol Biosynthesis Reduces γ-Secretase Activity and Amyloid-β Generation,” (Kim et al., 2016) the authors of the paper depleted cholesterol using AY49944, which blocks the final step of cholesterol biosynthesis. Thus, a relationship between γ-secretase and cholesterol biosynthesis is similarly identified, although in the inverse direction.
 
 Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.html) file.
 
