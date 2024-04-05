@@ -39,7 +39,13 @@ Interpretation and Post-analysis:
    * Identified set of significantly differentially expressed genes not included in the enriched pathways
    * Created Heatmaps
    * Identified some interesting genes (LDLR and VSNL1) from the dark matter set
-* Comparison to A2, original paper, and outside literature
+* Comparison to A2, original paper, and outside literature ✅
+   * Results from this analysis seems to be mostly in agreement with the findings from the original paper (Essayan-Perez & Südhof 2024)
+   * GSEA results underscore the significant enrichment of pathways related to cholesterol biosynthesis within the γ-secretase inhibition group
+   * When looking at the control group, the GSEAS results and Cytoscape visualizations seem to indicate a general enrichment in pathways associated with catabolic pathways, such as glycolysis
+   * “β-amyloid monomers drive up neuronal aerobic glycolysis in response to energy stressors” (Santangelo et al., 2021) seems to suggest loss of aerobic glycolysis may accelerate Alzheimer’s disease pathology. 
+
+
 
 Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.html) file.
 
