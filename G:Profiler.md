@@ -51,6 +51,10 @@ The 4 subtypes of ovarian cancer are: mesenchymal, proliferative, immunoreactive
 
 When querying TFEC, it reveals annotations with GO terms related to heat response, RNA metabolism, and transcription. It seems that TFEC is associated with response to stress (`GO:0006950`), response to stimulus (`GO:0050896`), and positive regulation of biological process (`GO:0048518`).
 
+# Conclusions:
+
+This task served as straightforward introduction to using G:Profiler. I appreciated the user-friendly GUI, which facilitated easy navigation and exploration, alongside the helpful tutorial tailored to meet the requirements of the assignment. Overall, this assignment showcases how I can use this tool in my analysis for A2.  
+
 # Citations
 
 Hu, Y., Taylor-Harding, B., Raz, Y., Haro, M., Recouvreux, M. S., Taylan, E., Lester, J., Millstein, J., Walts, A. E., Karlan, B. Y., & Orsulic, S. (2020). Are epithelial ovarian cancers of the mesenchymal subtype actually intraperitoneal metastases to the ovary? Frontiers in Cell and Developmental Biology, 8. https://doi.org/10.3389/fcell.2020.00647 
