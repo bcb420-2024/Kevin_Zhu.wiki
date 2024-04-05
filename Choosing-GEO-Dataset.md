@@ -28,6 +28,10 @@ Essayan-Perez et al. trans-differentiated human embryonic stem (ES) cells into i
 
 The authors seem to conclude that the upregulated genes induced by the γ-secretase inhibition in human neurons are associated with the synthesis or transport of cholesterol. 
 
+# Conclusions:
+
+Overall, this task was a good introduction to using the GEO database, and I am certain I will be using this tool in my future projects. The paper and dataset I ultimately selected appear particularly intriguing; given the ever-evolving nature of research in Alzheimer's Disease, investigating the pathways linking cholesterol metabolism is an area of significant interest.
+
 
 # Citations
 
