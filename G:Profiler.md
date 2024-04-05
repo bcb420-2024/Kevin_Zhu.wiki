@@ -4,7 +4,7 @@ The objective of this task is to use a provided list of [genes](https://github.c
 
 # Tasks completed
 
-1. Entered the provided parameters in the g:profiler website: 
+1. Entered the provided parameters in the g:profiler [website](https://biit.cs.ut.ee/gprofiler/gost): 
 * Data sources : Reactome, Go biologoical process, and Wiki pathways
 * Multiple hypothesis testing - Benjamini Hochberg
 
