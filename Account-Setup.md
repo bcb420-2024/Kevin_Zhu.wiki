@@ -9,3 +9,6 @@
    - Run `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2024-arm64`
    - Checked `http://localhost:8787/` to see if I could successfully access RStudio through Docker.
    - Created test files to see if files created in Docker container persisted after exiting the container. 
+
+# Citations
+Merkel, D. (2014). Docker: lightweight linux containers for consistent development and deployment. Linux Journal, 2014(239), 2.
