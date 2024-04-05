@@ -24,8 +24,6 @@ The authors of the paper (Essayan-Perez et al., 2023) show that chronic suppress
 
 ### Dataset Overview
 
-TODO: explain different treatments of neurons to inhibit γ-Secretase. ✅
-
 Essayan-Perez et al. trans-differentiated human embryonic stem (ES) cells into induced neurons (iNeurons), producing a population of relatively homogenous forebrain neurons. RNA-seq experiments were conducted on each of the six biological replicates, following three treatment protocols: **Control**, **DAPT**, and **LY411575**. Specifically, DAPT and LY411575 treatments pharmaceutically induced chronic inhibition of γ-secretase. 
 
 The authors seem to conclude that the upregulated genes induced by the γ-secretase inhibition in human neurons are associated with the synthesis or transport of cholesterol. 
