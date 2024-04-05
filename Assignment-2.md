@@ -2,6 +2,11 @@
 
 The object for this assignment is to take the normalized expression data from the previous Assignment #1 and rank the genes according to differential expression. Once this list ranked, thresholded over-representation analysis will be performed to highlight the dominant similarities in the top set of genes. For more information about the dataset of choice and previous work done to normalize the data, this [link](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1) contains the Journal entry for Assignment 1. 
 
+# Brief Overview of Assignment 1
+In [Assignment 1](https://github.com/bcb420-2024/Kevin_Zhu/wiki/Assignment-1), a dataset with GEO ID GSE206102 was downloaded, cleaned, and normalized for subsequent analysis in the following assignments. The final dataset coverage is 14244 genes; each condition ended up having four total replicates following normalization.
+
+The RNA-seq experiment associated with this dataset was conducted over six biological replicates of induced neuronal cells. There were three treatments: control (0.6% DMSO), DAPT(40 uM), and LY411575(2.5 uM). The latter two treatments were used to chronically inhibit γ-secretase. γ-secretase inhibition is known to lowered cellular cholesterol ester levels and reduce endocytosis of the low-density lipoprotein receptor (LDLR). However, No studies were carried out in human neurons. A more detailed overview about the dataset in the analysis can be found in the full write-up for Assignment #1.
+
 # Analysis Steps
 
 1. Differential gene expression  ✅
