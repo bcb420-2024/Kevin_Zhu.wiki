@@ -49,4 +49,8 @@ The 4 subtypes of ovarian cancer are: mesenchymal, proliferative, immunoreactive
 
 6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
 
+# Citations
 
+Hu, Y., Taylor-Harding, B., Raz, Y., Haro, M., Recouvreux, M. S., Taylan, E., Lester, J., Millstein, J., Walts, A. E., Karlan, B. Y., & Orsulic, S. (2020). Are epithelial ovarian cancers of the mesenchymal subtype actually intraperitoneal metastases to the ovary? Frontiers in Cell and Developmental Biology, 8. https://doi.org/10.3389/fcell.2020.00647 
+
+Jüri Reimand, Meelis Kull, Hedi Peterson, Jaanus Hansen, Jaak Vilo: g:Profiler — a web-based toolset for functional profiling of gene lists from large-scale experiments. (2007) Nucleic Acids Research 35 Web Server issue [doi.org/10.1093/nar/gkm226](https://doi.org/10.1093/nar/gkm226)[[PDF](https://biit.cs.ut.ee/gprofiler/Reimand_Vilo_gProfiler_NARws2007.pdf)].
