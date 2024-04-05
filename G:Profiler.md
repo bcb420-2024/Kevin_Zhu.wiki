@@ -47,7 +47,9 @@ The results indeed changed. These were the highest terms and their respective nu
 
 The 4 subtypes of ovarian cancer are: mesenchymal, proliferative, immunoreactive, and differentiated ([Y Hu et al., 2020](https://www.frontiersin.org/articles/10.3389/fcell.2020.00647/full)). The most likely ovarian expression subtype that the gene list represents is immunoreactive, as most of the top query results suggest that the pathway is related to the immune system. 
 
-6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:`ENSG00000105967`). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with it g:profiler?
+
+When querying TFEC, it reveals annotations with GO terms related to heat response, RNA metabolism, and transcription. It seems that TFEC is associated with response to stress (`GO:0006950`), response to stimulus (`GO:0050896`), and positive regulation of biological process (`GO:0048518`).
 
 # Citations
 
