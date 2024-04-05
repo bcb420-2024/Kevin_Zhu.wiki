@@ -27,6 +27,10 @@ The RNA-seq experiment associated with this dataset was conducted over six biolo
 
 Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A2_KevinZhu.html) file.
 
+# Conclusions
+
+Overall, this assignment was a good opportunity to use the tools introduced in this class, especially `g:Profiler`. In the end, I was able to complete the objective for this task and the thresholded over-representation analysis seemed to recapitulate the results published in the original paper. This was also the first time that I've used a design matrix for DE analysis; the statistical and mathematical intricacies of this process are still a bit fuzzy for me, so I will have to look closer into this technique in the future. 
+
 # Citations
 
 Bache S, Wickham H (2022). magrittr: A Forward-Pipe Operator for R. R package version 2.0.3, https://github.com/tidyverse/magrittr, https://magrittr.tidyverse.org/.
