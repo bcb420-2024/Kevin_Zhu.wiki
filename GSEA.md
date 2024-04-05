@@ -40,3 +40,12 @@ We also opted to dable the Inferred from Electronic Annotation (IEA) category du
    * NES: -3.0092, FDR: 0.000
    * 79 genes in the leading edge
    * Top gene: PROCR
+
+# Citations
+
+Merico, D., Isserlin, R., Stueker, O., Emili, A., & Bader, G. D. (2010). 
+Enrichment map: A network-based method for gene-set enrichment visualization 
+and interpretation. PLoS ONE, 5(11). 
+https://doi.org/10.1371/journal.pone.0013984 
+
+Subramanian, A., Tamayo, P., Mootha, V. K., Mukherjee, S., Ebert, B. L., Gillette, M. A., Paulovich, A., Pomeroy, S. L., Golub, T. R., Lander, E. S., & Mesirov, J. P. (2005). Gene set enrichment analysis: A knowledge-based approach for interpreting genome-wide expression profiles. Proceedings of the National Academy of Sciences, 102(43), 15545–15550. https://doi.org/10.1073/pnas.0506580102 
