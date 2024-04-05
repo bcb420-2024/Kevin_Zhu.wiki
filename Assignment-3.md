@@ -45,9 +45,11 @@ Interpretation and Post-analysis:
    * When looking at the control group, the GSEAS results and Cytoscape visualizations seem to indicate a general enrichment in pathways associated with catabolic pathways, such as glycolysis
    * “β-amyloid monomers drive up neuronal aerobic glycolysis in response to energy stressors” (Santangelo et al., 2021) seems to suggest loss of aerobic glycolysis may accelerate Alzheimer’s disease pathology. 
 
-
-
 Final output of this Assignment is an [Rmd](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.Rmd) and [html](https://github.com/bcb420-2024/Kevin_Zhu/blob/main/A3_KevinZhu.html) file.
+
+# Conclusions
+
+This is the final assignment of the course, so it is a culmination of the outputs we have found using all the techniques learned so far. In particular, building the Cytoscape enrichment maps were particularly interesting, as they seemed to support the findings of the original paper, while also pointing to interesting processes related to catabolism. Overall, the results from this analysis showcase just interconnected nature of biological pathways are, which underscores the complexity of illnesses like Alzheimer's disease. That said, I did struggle with using R in conjunction with the other tools (namely Cytoscape) in Docker, so I will take a closer look into automating these processes in the future.  
 
 # Citations
 
