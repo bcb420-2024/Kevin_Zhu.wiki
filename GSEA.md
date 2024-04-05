@@ -5,9 +5,11 @@ The objective of this task is to perform a GSEA preranked analysis, given a rank
 # Tasks completed
 1. Successfully performed a local [download](https://www.gsea-msigdb.org/gsea/index.jsp) of GSEA. It is possible to use GSEA through R, whether through the command line or `fgsea`. However, for the sake of this introductory analysis, we will be using its GUI. 
 
-2. The mesenchymal vs immuno rank file was downloaded from [here](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk). The genesets used for this analysis were taken [from](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt) the Bader lab. It contains GO biological process, no IEA and pathways, no PFOCR, and was updated on March 1, 2024. This geneset was suggested by Prof. Isserlin in an announcement. The command below was used to download the rank file:
+2. The mesenchymal vs immuno rank file was downloaded from [here](https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk). The genesets used for this analysis were taken [from](https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt) the Bader lab. It contains GO biological process, no IEA and pathways, no PFOCR, and was updated on March 1, 2024. This geneset was suggested by Prof. Isserlin in an announcement. The command below was used to download the rank file and geneset:
 
 `wget https://raw.githubusercontent.com/bcb420-2020/Student_Wiki/master/MesenvsImmuno_RNASeq_ranks.rnk`
+
+`wget https://download.baderlab.org/EM_Genesets/March_01_2024/Human/symbol/Human_GOBP_AllPathways_noPFOCR_no_GO_iea_March_01_2024_symbol.gmt`
 
 3. Followed the [tutorial](https://baderlab.github.io/CBW_Pathways_2023/gsea-lab.html) and performed GSEA using the following parameters:
    * Maximum geneset size: 200
