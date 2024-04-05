@@ -48,6 +48,10 @@ We also opted to dable the Inferred from Electronic Annotation (IEA) category du
    * 79 genes in the leading edge
    * Top gene: PROCR
 
+# Conclusions
+
+GSEA analysis was conducted on the supplied dataset, and the results are displayed above. Significant statistical outcomes were attained for both subtypes. Additionally, prominent top hits were discerned within each subtype, which showcases how GSEA can be used in my future analysis.
+
 # Citations
 
 Korotkevich G., Sukhov V., Sergushichev A. Fast gene set enrichment analysis. bioRxiv (2019), doi:10.1101/060012
